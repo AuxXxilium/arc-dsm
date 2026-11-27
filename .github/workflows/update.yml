@@ -76,7 +76,7 @@ jobs:
         run: |
           sudo rm -rf -- ./configs
           mkdir -p ./configs
-          curl --insecure -fsSL "https://raw.githubusercontent.com/AuxXxilium/arc-configs/main/platforms.yml" \
+          curl -fsSL "https://raw.githubusercontent.com/AuxXxilium/arc-configs/main/platforms.yml" \
             -o ./configs/platforms.yml
 
       - name: Update

@@ -48,7 +48,7 @@ jobs:
         run: |
           sudo rm -rf -- ./configs
           mkdir -p ./configs
-          curl --insecure -fsSL "https://raw.githubusercontent.com/AuxXxilium/arc-configs/main/platforms.yml" \
+          curl -fsSL "https://raw.githubusercontent.com/AuxXxilium/arc-configs/main/platforms.yml" \
             -o ./configs/platforms.yml
 
       - name: Rebuild data.yml and webdata.txt
@@ -132,6 +132,17 @@ jobs:
               SEEN_URLS["${PAT_URL}"]="${VERSION}"
               PRODUCTVER="${VERSION%%-*}"
               ENTRIES="${ENTRIES}    \"${VERSION}\":\n      url: \"${PAT_URL}\"\n      hash: \"${PAT_HASH}\"\n"
+              # The SHA-256 of the boot files in files/<MODEL>/<ver>/<hash>.tar,
+              # as update.sh took them out of the PAT. The loader checks the
+              # tar's zImage and rd.gz against these, from the data.yml its
+              # configs release carries, not against the hashes in the tar.
+              for H in "zimage zImage_hash" "ramdisk ramdisk_hash"; do
+                set -- ${H}
+                SUM="$(tr -d '[:space:]' < "${VERSION_DIR}/${2}" 2>/dev/null | tr 'A-F' 'a-f')"
+                if [ "${#SUM}" -eq 64 ] && [ -z "${SUM//[0-9a-f]/}" ]; then
+                  ENTRIES="${ENTRIES}      ${1}: \"${SUM}\"\n"
+                fi
+              done
               printf '\n%s %s (%s)\nUrl: %s\nHash: %s\n' \
                 "${MODEL}" "${PRODUCTVER}" "${VERSION}" "${PAT_URL}" "${PAT_HASH}" >> "${WEBDATA}"
             done < <(find "${MODEL_DIR}" -mindepth 1 -maxdepth 1 -type d | sort -t- -k4 -Vr)

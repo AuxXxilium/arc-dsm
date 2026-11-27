@@ -118,7 +118,7 @@ getDSM() {
 
   rm -f "${PAT_PATH}"
   echo "Downloading ${PAT_FILE}"
-  STATUS=$(curl -k -w "%{http_code}" -L "${PAT_URL}" -o "${PAT_PATH}" --progress-bar)
+  STATUS=$(curl -w "%{http_code}" -L "${PAT_URL}" -o "${PAT_PATH}" --progress-bar)
   if [ $? -ne 0 ] || [ "${STATUS}" -ne 200 ]; then
     rm -f "${PAT_PATH}"
     echo "Error downloading"
@@ -224,8 +224,8 @@ mkdir -p "${TMP_PATH}" "${CACHE_PATH}" "configs"
 
 # --- Get configs ---
 if [ ! -f "configs/platforms.yml" ]; then
-  TAG="$(curl --insecure -m 10 -s https://api.github.com/repos/AuxXxilium/arc-configs/releases/latest | grep "tag_name" | awk '{print substr($2, 2, length($2)-3)}')"
-  curl --insecure -s -L "https://github.com/AuxXxilium/arc-configs/releases/download/${TAG}/configs-${TAG}.zip" -o "configs.zip"
+  TAG="$(curl -m 10 -s https://api.github.com/repos/AuxXxilium/arc-configs/releases/latest | grep "tag_name" | awk '{print substr($2, 2, length($2)-3)}')"
+  curl -s -L "https://github.com/AuxXxilium/arc-configs/releases/download/${TAG}/configs-${TAG}.zip" -o "configs.zip"
   unzip -oq "configs.zip" -d "configs" 2>/dev/null
   rm -f "configs.zip"
 fi
@@ -241,7 +241,7 @@ python3 scripts/functions.py getpats -w "." -j "${TMP_PATH}/data.yml"
 BACKUP_DATA_URL="${BACKUP_DATA_URL:-https://github.com/AuxXxilium/arc-dsm/raw/refs/heads/backup/data.yml}"
 if [ -n "${BACKUP_DATA_URL}" ]; then
   BACKUP_URL_DATA_PATH="${TMP_PATH}/backup-url-data.yml"
-  if curl --insecure -sSfL "${BACKUP_DATA_URL}" -o "${BACKUP_URL_DATA_PATH}"; then
+  if curl -sSfL "${BACKUP_DATA_URL}" -o "${BACKUP_URL_DATA_PATH}"; then
     mergeMissingDataFromSource "${BACKUP_URL_DATA_PATH}" "${BACKUP_DATA_URL}"
   else
     echo "Note: could not download backup data.yml, skipping merge"
