@@ -41,7 +41,6 @@ def getpats(workpath, jsonpath):
     session.mount("http://", adapter)
     session.mount("https://", adapter)
     session.trust_env = False
-    urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
     # --- Step 1: RSS → model->platform map + Enterprise PATs ---
     # model_platforms: lowercase_model -> list of platforms
@@ -99,7 +98,7 @@ def getpats(workpath, jsonpath):
 
     def collect_pages(index_url, base_url, min_version=None):
         try:
-            r = session.get(index_url, timeout=15, verify=False)
+            r = session.get(index_url, timeout=15)
             r.encoding = "utf-8"
         except Exception as e:
             click.echo(f"Error fetching index {index_url}: {e}", err=True)
@@ -143,7 +142,7 @@ def getpats(workpath, jsonpath):
     pats = {}
     for (page_url, version_str) in pages_to_scrape:
         try:
-            r = session.get(page_url, timeout=15, verify=False)
+            r = session.get(page_url, timeout=15)
             r.encoding = "utf-8"
         except Exception:
             continue
