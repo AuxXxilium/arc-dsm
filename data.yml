@@ -1856,6 +1856,11 @@ epyc7002:
       ramdisk: "48227142edd6ea969ebec6c3160c9939aef5a853e1ba2556d3401a68c5953357"
 epyc7003:
   "FS6420":
+    "7.4.1-90080-1":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_FS6420_90080.pat"
+      hash: "d5813fea289af31ac396cecb498fc87f"
+      zimage: "d312d1e23dca1c8f4408bbcc35a03c4dfe3659796114b560d9b2787ea9dabecb"
+      ramdisk: "a9a96236dc277a5a971f1fa3089dd71632556cc6527220558f0d3efe6a17ccca"
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_FS6420_90080.pat"
       hash: "72a73c589192915ecde0a68feac1883e"
@@ -1877,23 +1882,16 @@ epyc7003:
       zimage: "8401e4500c1567412f004945e3849c69740cec71387cb9458e6db222ead6b9c0"
       ramdisk: "50daa6c0a55c64fc84a466aa92413f3894c3b689fbdb33a04a618be3fe9dd636"
   "RS11626xs+":
+    "7.4.1-90080-1":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_RS11626xs%2B_90080.pat"
+      hash: "fca5e9aa454a7eea7bc0093f7f8d7519"
+      zimage: "d312d1e23dca1c8f4408bbcc35a03c4dfe3659796114b560d9b2787ea9dabecb"
+      ramdisk: "ac378911f071598beccf1c03ecaafa4a1470c083487f20b21d17b2396e963577"
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_RS11626xs%2B_90080.pat"
       hash: "51053fc04caedf8942770ae218b60379"
       zimage: "b10dc4560bed4272c4b741ca05981e572bacc081b8f1e75ac98fe048d4550ba0"
       ramdisk: "b3761658d00df6a2a24ad3012ed7f5c922625c3ae52b96940f8fab0edd518372"
-epyc7003ntb:
-  "PAS7700":
-    "7.4.0-101205-0":
-      url: "https://global.download.synology.com/download/DSM_Enterprise/release/1.0.1/101205/DSM_Enterprise_PAS7700_101205.pat"
-      hash: "6daae937f96fde498b066397aecc581e"
-      zimage: "f23985d9b7025d808018cf229f2188084f73cfd918885b32cae4856698e2cb87"
-      ramdisk: "d16731bba42a6a438fcf0b2a5007fe02ae6d820b8cf5f6993637a8d2c06b10ce"
-    "7.4.0-101188-0":
-      url: "https://global.download.synology.com/download/DSM_Enterprise/release/1.0/101188/DSM_Enterprise_PAS7700_101188.pat"
-      hash: "4f2bc9018ff047caa3944d1314598a34"
-      zimage: "642a90c0a8197dec46a4ab4b216104f9cf5245cc2846b577ceeb917ae594e39d"
-      ramdisk: "6a68b125bc2eb29b75fc12bec568ef1320da5dd449a5fc5afc85c7180b7df40c"
 geminilake:
   "DS1520+":
     "7.4.1-90080-0":
@@ -2556,6 +2554,11 @@ purley:
       zimage: "6cb5b2e563f4351b4e91130eff98c95bd8153ab5b67414e1926d1b917179195b"
       ramdisk: "be37f8816f54e11a4a9c4c8eadb2f41fba719d7564d0f7329e395fe6501ef64b"
   "HD6500":
+    "7.4.1-90080-1":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_HD6500_90080.pat"
+      hash: "a8ea91ae077314fceb43bbe49187d281"
+      zimage: "847d8ef529d7cb3641a1947c04d41939005073cc41dcc9f53d20bc5798b166a6"
+      ramdisk: "bf8ff8f7f2c72da3ee3e03f7d9407e776f900404e054e0518d266fa825d1bf2f"
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_HD6500_90080.pat"
       hash: "f4b2b68d241b689a0066f89fe1a70bb5"

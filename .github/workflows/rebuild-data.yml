@@ -125,11 +125,14 @@ jobs:
               PAT_HASH="$(tr -d '[:space:]' < "${PAT_HASH_FILE}")"
               [ -z "${PAT_URL}" ] && continue
               [ -z "${PAT_HASH}" ] && continue
-              if [ -n "${SEEN_URLS[${PAT_URL}]:-}" ]; then
-                echo "Skipping duplicate ${MODEL} ${VERSION} (same URL as ${SEEN_URLS[${PAT_URL}]})"
+              # Synology sometimes replaces a file under the same URL (7.4.1-90080
+              # became Update 1): both stay, so installed systems keep their entry.
+              SEEN_KEY="${PAT_URL} ${PAT_HASH}"
+              if [ -n "${SEEN_URLS[${SEEN_KEY}]:-}" ]; then
+                echo "Skipping duplicate ${MODEL} ${VERSION} (same file as ${SEEN_URLS[${SEEN_KEY}]})"
                 continue
               fi
-              SEEN_URLS["${PAT_URL}"]="${VERSION}"
+              SEEN_URLS["${SEEN_KEY}"]="${VERSION}"
               PRODUCTVER="${VERSION%%-*}"
               ENTRIES="${ENTRIES}    \"${VERSION}\":\n      url: \"${PAT_URL}\"\n      hash: \"${PAT_HASH}\"\n"
               # The SHA-256 of the boot files in files/<MODEL>/<ver>/<hash>.tar,
