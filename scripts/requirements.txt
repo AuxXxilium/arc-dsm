@@ -1,8 +1,4 @@
-bs4
 click
-kmodule
+PyYAML
 requests
-requests-toolbelt
-openpyxl
-qrcode[pil]
-beautifulsoup4
+urllib3

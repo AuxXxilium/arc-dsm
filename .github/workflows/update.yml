@@ -64,9 +64,10 @@ jobs:
             python3-full
           sudo wget -qO /usr/local/bin/yq https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64
           sudo chmod +x /usr/local/bin/yq
-          PYTHON_LIB="$(dirname "$(realpath "$(which python3)")")"
-          sudo mv -f "${PYTHON_LIB}/EXTERNALLY-MANAGED" "${PYTHON_LIB}/EXTERNALLY-MANAGED.bak" 2>/dev/null || true
-          sudo pip3 install -q -U -r scripts/requirements.txt
+          # An environment of our own: the runner's Python packages belong to the
+          # system, and pip can neither replace nor remove them.
+          sudo python3 -m venv /opt/arc-venv
+          sudo /opt/arc-venv/bin/pip install -q -U -r scripts/requirements.txt
 
       - name: Clean Files
         if: inputs.cleanfiles == true
@@ -80,7 +81,7 @@ jobs:
             -o ./configs/platforms.yml
 
       - name: Update
-        run: sudo ./update.sh
+        run: sudo env "PATH=/opt/arc-venv/bin:${PATH}" ./update.sh
 
   rebuild-data:
     needs: dsm-files
