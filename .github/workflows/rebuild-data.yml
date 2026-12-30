@@ -30,6 +30,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@main
         with:
+          # The branch as it is now: after Update Data the run still names the
+          # commit it was started on, without the files it has just added.
+          ref: ${{ github.ref_name }}
           fetch-depth: 1
           sparse-checkout: |
             dsm
