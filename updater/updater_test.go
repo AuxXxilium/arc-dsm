@@ -130,23 +130,11 @@ func tarOf(files ...string) []byte {
 	return b.Bytes()
 }
 
-func xz(t *testing.T, b []byte, format string) string {
-	c := exec.Command("xz", "-c", "-F", format)
-	c.Stdin = bytes.NewReader(b)
-	out, err := c.Output()
-	if err != nil {
-		t.Skip("no xz: ", err)
-	}
-	return string(out)
-}
-
 // patOf is an unencrypted PAT of DSM 7.4.1-90080 with this smallfixnumber.
-func patOf(t *testing.T, fix int, extra string) []byte {
+func patOf(_ *testing.T, fix int, extra string) []byte {
 	version := fmt.Sprintf("majorversion=\"7\"\nproductversion=\"7.4.1\"\nbuildnumber=\"90080\"\nsmallfixnumber=\"%d\"\n", fix)
-	rd := xz(t, tarOf("usr/lib/modules/a.ko", "ramdisk", "usr/lib/modules/b.ko", "ramdisk", "etc/x", "x"), "lzma") + "signature"
-	hda := xz(t, tarOf("./usr/lib/modules/b.ko", "system", "bin/sh", "sh"), "xz")
-	return tarOf("VERSION", version, "zImage", "kernel"+extra, "rd.gz", rd, "GRUB_VER", "g", "grub_cksum.syno", "c",
-		"hda1.tgz", hda, "../../evil", "e", "packages/zImage", "no", "fill", strings.Repeat("x", 2<<20))
+	return tarOf("VERSION", version, "zImage", "kernel"+extra, "rd.gz", "ramdisk", "GRUB_VER", "g", "grub_cksum.syno", "c",
+		"hda1.tgz", "system", "../../evil", "e", "packages/zImage", "no", "fill", strings.Repeat("x", 2<<20))
 }
 
 const u0 = "/download/DSM/release/7.4.1/90080/DSM_DS720%2B_90080.pat"
@@ -281,18 +269,8 @@ func TestNewVersion(t *testing.T) {
 	if git(t, origin, "rev-parse", "new:dsm/DS720+/7.4.1-90080-0") != before {
 		t.Error("the old entry changed")
 	}
-	mods := map[string]string{}
-	tr := tar.NewReader(strings.NewReader(git(t, origin, "cat-file", "blob", "new:modules/DS720+/7.4.1/"+sum+".tar") + "\x00"))
-	for {
-		h, err := tr.Next()
-		if err != nil {
-			break
-		}
-		b, _ := io.ReadAll(tr)
-		mods[h.Name] = string(b)
-	}
-	if mods["./a.ko"] != "ramdisk" || mods["./b.ko"] != "system" || mods["./.module_pat_hash"] != sum+"\n" || len(mods) != 4 {
-		t.Errorf("modules %q", mods)
+	if n := git(t, origin, "ls-tree", "--name-only", "new"); strings.Contains(n, "modules") {
+		t.Error(n)
 	}
 
 	// A second run has nothing to do.
@@ -349,13 +327,17 @@ func TestSwap(t *testing.T) {
 	}
 }
 
-// data.yml puts -10 below -2: the loaders would take the older file for the
-// present one, so there is no entry without the owner.
-func TestSwapSorting(t *testing.T) {
+// Versions count by number: -10 comes after -2 and gets its entry. An older
+// one does not, for the loaders would go on to take -10 for the present file.
+func TestSwapOrder(t *testing.T) {
 	s, _, clone := setup(t)
-	for i, fix := range []int{2, 10} {
+	for i, fix := range []int{2, 10, 9} {
 		s.files[u0] = &served{data: patOf(t, fix, "x"), modified: day.AddDate(0, i, 0)}
-		counts(t, must(t, s, clone()), 1-i, i, 0, 0)
+		added := 1
+		if fix == 9 {
+			added = 0
+		}
+		counts(t, must(t, s, clone()), added, 1-added, 0, 0)
 	}
 }
 
@@ -453,43 +435,16 @@ func TestReproducible(t *testing.T) {
 	var got [2]string
 	for i := range got {
 		out := t.TempDir()
-		if err := build(t.Context(), src, out, p, "u", "abc", day); err != nil {
+		if err := build(src, out, p, "u", "abc", day); err != nil {
 			t.Fatal(err)
 		}
 		a, _ := os.ReadFile(filepath.Join(out, p.Files))
-		b, _ := os.ReadFile(filepath.Join(out, p.Modules))
-		if len(a)%10240 != 0 || len(b)%10240 != 0 || len(b) == 0 {
-			t.Error(len(a), len(b))
+		if len(a)%10240 != 0 || len(a) == 0 {
+			t.Error(len(a))
 		}
-		got[i] = string(a) + string(b)
+		got[i] = string(a)
 	}
 	if got[0] != got[1] {
 		t.Error("two runs differ")
-	}
-}
-
-func TestCpio(t *testing.T) {
-	cmd := exec.Command("cpio", "-o", "-H", "newc", "--quiet")
-	cmd.Dir = t.TempDir()
-	write(t, cmd.Dir, "usr/lib/modules/x.ko", "12345")
-	write(t, cmd.Dir, "usr/lib/modules/empty", "")
-	os.Symlink("x.ko", filepath.Join(cmd.Dir, "usr/lib/modules/l.ko"))
-	cmd.Stdin = strings.NewReader("usr/lib/modules\nusr/lib/modules/x.ko\nusr/lib/modules/empty\nusr/lib/modules/l.ko\n")
-	b, err := cmd.Output()
-	if err != nil {
-		t.Skip("no cpio: ", err)
-	}
-	f := filepath.Join(cmd.Dir, "rd.gz")
-	os.WriteFile(f, []byte(xz(t, b, "lzma")+"junk"), 0o644)
-	mods := map[string]*member{}
-	if err := readModules(t.Context(), f, mods); err != nil {
-		t.Fatal(err)
-	}
-	if len(mods) != 3 || string(mods["x.ko"].data) != "12345" || mods["l.ko"].head.Linkname != "x.ko" {
-		t.Errorf("%v", mods)
-	}
-	os.WriteFile(f, []byte(xz(t, b[:len(b)/2], "lzma")), 0o644)
-	if readModules(t.Context(), f, mods) == nil {
-		t.Error("a cut archive passed")
 	}
 }

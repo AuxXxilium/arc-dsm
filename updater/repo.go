@@ -12,6 +12,7 @@ import (
 	"os/exec"
 	"path/filepath"
 	"slices"
+	"strconv"
 	"strings"
 	"time"
 )
@@ -21,6 +22,18 @@ type Entry struct {
 	Model, Version, URL, MD5 string
 	// Inside is the version the PAT itself names.
 	Inside string
+}
+
+// compareVersions compares versions' numbers one by one: -10 is above -9.
+func compareVersions(a, b string) int {
+	numbers := func(v string) (n []int) {
+		for _, f := range strings.FieldsFunc(v, func(c rune) bool { return c < '0' || c > '9' }) {
+			i, _ := strconv.Atoi(f)
+			n = append(n, i)
+		}
+		return
+	}
+	return slices.Compare(numbers(a), numbers(b))
 }
 
 // readEntries reads dsm/. A folder without an address or a hash is none.

@@ -7,8 +7,8 @@
 # See /LICENSE for more information.
 #
 
-# Reads Synology's new and swapped PATs into dsm/, files/ and modules/ and
-# pushes them: see updater/README.md. "./update.sh -dry-run" only shows them.
+# Reads Synology's new and swapped PATs into dsm/ and files/ and pushes
+# them: see updater/README.md. "./update.sh -dry-run" only shows them.
 
 set -e
 

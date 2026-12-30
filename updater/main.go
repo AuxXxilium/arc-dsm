@@ -223,7 +223,7 @@ func (r *run) plan(ctx context.Context) {
 func (r *run) check(u string, now Remote, err error) {
 	entries, x, listed := r.byURL[u], r.index[u], r.list.MD5[u]
 	// The entry with the file that was there last.
-	e := slices.MaxFunc(entries, func(a, b *Entry) int { return strings.Compare(a.Version, b.Version) })
+	e := slices.MaxFunc(entries, func(a, b *Entry) int { return compareVersions(a.Version, b.Version) })
 	if x != nil {
 		if i := slices.IndexFunc(entries, func(e *Entry) bool { return e.MD5 == x.MD5 }); i >= 0 {
 			e = entries[i]
@@ -289,12 +289,12 @@ func (r *run) why(old *Entry, inside string) string {
 		return "There already is an entry of that name with another file."
 	}
 	// The loaders take an address's first entry in data.yml for the file that
-	// is there now, and data.yml is sorted by the names' bytes, descending.
+	// is there now, and data.yml has the newest version first.
 	r.mu.RLock()
 	defer r.mu.RUnlock()
 	for _, e := range r.byURL[old.URL] {
-		if e.Version > inside {
-			return "Its name would stand below " + e.Version + " in data.yml, and the loaders take the first one for the present file."
+		if compareVersions(e.Version, inside) > 0 {
+			return "It is older than " + e.Version + ", which the loaders would go on to take for the present file."
 		}
 	}
 	return ""
@@ -400,7 +400,7 @@ func (r *run) read(ctx context.Context, j job, dir string) (res result) {
 	}
 	res.entry = &Entry{j.Model, name, j.URL, sums.MD5, inside}
 	res.dir = filepath.Join(dir, "new")
-	res.err = build(ctx, filepath.Join(dir, "pat"), res.dir, entryPaths(j.Model, name, sums.MD5), j.URL, sums.MD5, now.Modified)
+	res.err = build(filepath.Join(dir, "pat"), res.dir, entryPaths(j.Model, name, sums.MD5), j.URL, sums.MD5, now.Modified)
 	res.note = fmt.Sprintf("%d MB, download %.0f s, rest %.0f s", now.Size>>20, loaded.Seconds(), (time.Since(start) - loaded).Seconds())
 	return
 }
@@ -433,11 +433,8 @@ func (r *run) take(ctx context.Context, res result) error {
 	e := res.entry
 	p := entryPaths(e.Model, e.Version, e.MD5)
 	paths := []string{indexFile}
-	for _, q := range []string{p.DSM, p.Files, p.Modules} {
+	for _, q := range []string{p.DSM, p.Files} {
 		from, to := filepath.Join(res.dir, q), filepath.Join(r.root, q)
-		if _, err := os.Stat(from); err != nil {
-			continue // a PAT without modules
-		}
 		if err := os.MkdirAll(filepath.Dir(to), 0o755); err != nil {
 			return err
 		}

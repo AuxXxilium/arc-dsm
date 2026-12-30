@@ -1,7 +1,7 @@
 # Updater
 
-Brings Synology's new PATs into `dsm/`, `files/` and `modules/`. Started by the
-workflow "Update Data", or by `./update.sh` (`-dry-run` only shows what would be
+Brings Synology's new PATs into `dsm/` and `files/`. Started by the workflow
+"Update Data", or by `./update.sh` (`-dry-run` only shows what would be
 done, `-model` and `-version` limit it).
 
 1. The RSS feed and the archive's pages give the PATs of the supported platforms.
@@ -22,3 +22,16 @@ address, the `VERSION` in it decides:
 `index.jsonl` has one line per address: the MD5, ETag, size and date of the file that
 is there. Only the updater reads it. A missing line is made anew, if need be by
 downloading that PAT once.
+
+## Modules
+
+`modules/` has DSM's own kernel modules up to the versions of December 2026. New
+versions get none: nothing reads them automatically. For arc-modules-source's
+`order.py --dsm`, take them out of the PAT, as root:
+
+```
+mkdir pat rd hda1
+LD_LIBRARY_PATH=extractor extractor/syno_extract_system_patch file.pat pat
+(cd rd && xz -dc ../pat/rd.gz | cpio -idm)       # xz reports the signature at the end
+(cd hda1 && xz -dc ../pat/hda1.tgz | cpio -idm)  # then usr/lib/modules of rd, hda1 over it
+```

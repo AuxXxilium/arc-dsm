@@ -155,7 +155,9 @@ jobs:
               done
               printf '\n%s %s (%s)\nUrl: %s\nHash: %s\n' \
                 "${MODEL}" "${PRODUCTVER}" "${VERSION}" "${PAT_URL}" "${PAT_HASH}" >> "${WEBDATA}"
-            done < <(find "${MODEL_DIR}" -mindepth 1 -maxdepth 1 -type d | sort -t- -k4 -Vr)
+            # Newest first, by number (-11, -10, -9): the loaders take the
+            # first entry of an address for the file that is there now.
+            done < <(find "${MODEL_DIR}" -mindepth 1 -maxdepth 1 -type d | sort -Vr)
 
             [ -z "${ENTRIES}" ] && continue
 
