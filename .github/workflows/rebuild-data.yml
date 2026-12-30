@@ -34,10 +34,14 @@ jobs:
           # commit it was started on, without the files it has just added.
           ref: ${{ github.ref_name }}
           fetch-depth: 1
+          # Only what is read here, not the boot files beside it.
+          filter: blob:none
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            dsm
-            data.yml
-            webdata.txt
+            /data.yml
+            /webdata.txt
+            /dsm/*/*/pat_url
+            /dsm/*/*/*_hash
 
       - name: Initialization environment
         run: |

@@ -16,75 +16,78 @@ on:
         options:
           - ubuntu-latest
           - self-hosted
-      cleanfiles:
-        description: 'clean files'
+      dry_run:
+        description: "only show what would be done"
         default: false
         type: boolean
+      model:
+        description: "only this model (DS920+), empty for all"
+        default: ""
+        type: string
+      version:
+        description: "only this version (7.4.1 or 7.4.1-90080-1), empty for all"
+        default: ""
+        type: string
+
+# Two runs at once would add the same entries.
+concurrency:
+  group: update-data-${{ github.ref_name }}
 
 jobs:
   dsm-files:
     runs-on: ${{ inputs.runs }}
+    # GitHub ends a job after six hours. The updater starts no new PAT after
+    # five; the next run goes on from there.
+    timeout-minutes: 350
     steps:
-      - name: Free Disk Space (Ubuntu)
-        uses: jlumbroso/free-disk-space@main
-        with:
-          swap-storage: false
-
+      # Without the PATs' files: they are tens of GB, and only the addresses,
+      # hashes and versions are read.
       - name: Checkout
         uses: actions/checkout@main
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/dsm/
+            !/files/
+            !/modules/
+            /dsm/*/*/pat_url
+            /dsm/*/*/pat_hash
+            /dsm/*/*/VERSION
 
-      - name: Initialization environment
-        run: |
-          sudo git config --global user.email "info@auxxxilium.tech"
-          sudo git config --global user.name "AuxXxilium"
-          sudo timedatectl set-timezone "Europe/Berlin"
+      - name: Set up Go
+        uses: actions/setup-go@v6
+        with:
+          go-version: "1.27.5"
+          cache: false
 
-          sudo apt-get update -qq
-          sudo apt-get install -y \
-            jq \
-            build-essential \
-            libtool \
-            pkgconf \
-            libzstd-dev \
-            liblzma-dev \
-            libssl-dev \
-            gawk \
-            cpio \
-            gettext \
-            libelf-dev \
-            qemu-utils \
-            busybox \
-            dialog \
-            curl \
-            sed \
-            zip \
-            unzip \
-            python3-full
-          sudo wget -qO /usr/local/bin/yq https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64
-          sudo chmod +x /usr/local/bin/yq
-          # An environment of our own: the runner's Python packages belong to the
-          # system, and pip can neither replace nor remove them.
-          sudo python3 -m venv /opt/arc-venv
-          sudo /opt/arc-venv/bin/pip install -q -U -r scripts/requirements.txt
-
-      - name: Clean Files
-        if: inputs.cleanfiles == true
-        run: sudo rm -rf ./files ./dsm
+      - name: Test the updater
+        run: cd updater && go vet . && go test .
 
       - name: Download configs
         run: |
-          sudo rm -rf -- ./configs
           mkdir -p ./configs
           curl -fsSL "https://raw.githubusercontent.com/AuxXxilium/arc-configs/main/platforms.yml" \
             -o ./configs/platforms.yml
 
+      # As root: Synology's extractor gives its files to root.
       - name: Update
-        run: sudo env "PATH=/opt/arc-venv/bin:${PATH}" ./update.sh
+        env:
+          BRANCH: ${{ github.ref_name }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          MODEL: ${{ inputs.model }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          sudo env "PATH=${PATH}" TZ=Europe/Berlin GITHUB_STEP_SUMMARY="${GITHUB_STEP_SUMMARY}" \
+            ./update.sh -branch "${BRANCH}" -dry-run="${DRY_RUN}" -model "${MODEL}" -version "${VERSION}"
 
+  # Also after a run that stopped with an error: what it had pushed is whole.
   rebuild-data:
     needs: dsm-files
+    if: ${{ !cancelled() && !inputs.dry_run }}
     uses: ./.github/workflows/rebuild-data.yml
     with:
       runs: ${{ inputs.runs }}
