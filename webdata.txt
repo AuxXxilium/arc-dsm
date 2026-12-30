@@ -127,22 +127,6 @@ DS620slim 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS620slim_72806.pat
 Hash: 4c3a37f192511d17d956fad40ddfac8d
 
-DS620slim 7.2.1 (7.2.1-69057-9)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-9/DSM_DS620slim_69057.pat
-Hash: 2d10c18f8194713a310411dcadc994b2
-
-DS620slim 7.2.1 (7.2.1-69057-8)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-8/DSM_DS620slim_69057.pat
-Hash: f68df51d45a882d6175aca91f884a8f9
-
-DS620slim 7.2.1 (7.2.1-69057-7)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-7/DSM_DS620slim_69057.pat
-Hash: d322b5ecc5ecd93c6a4f8cf0a30e3503
-
-DS620slim 7.2.1 (7.2.1-69057-6)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-6/DSM_DS620slim_69057.pat
-Hash: aa5defa2332f6a8c45ed6120686e723f
-
 DS620slim 7.2.1 (7.2.1-69057-14)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-14/DSM_DS620slim_69057.pat
 Hash: d4ec0e56921d1b96ca93a5b183a4506a
@@ -162,6 +146,22 @@ Hash: bb0ab872474c8932f86fb13d3361cada
 DS620slim 7.2.1 (7.2.1-69057-10)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-10/DSM_DS620slim_69057.pat
 Hash: 4eb7168053fca28d36f1906ae69c63a0
+
+DS620slim 7.2.1 (7.2.1-69057-9)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-9/DSM_DS620slim_69057.pat
+Hash: 2d10c18f8194713a310411dcadc994b2
+
+DS620slim 7.2.1 (7.2.1-69057-8)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-8/DSM_DS620slim_69057.pat
+Hash: f68df51d45a882d6175aca91f884a8f9
+
+DS620slim 7.2.1 (7.2.1-69057-7)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-7/DSM_DS620slim_69057.pat
+Hash: d322b5ecc5ecd93c6a4f8cf0a30e3503
+
+DS620slim 7.2.1 (7.2.1-69057-6)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-6/DSM_DS620slim_69057.pat
+Hash: aa5defa2332f6a8c45ed6120686e723f
 
 DS620slim 7.2.1 (7.2.1-69057-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS620slim_69057.pat
@@ -1847,6 +1847,14 @@ DS225+ 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_DS225%2B_81180.pat
 Hash: 1b6c1243a5e6119f2ad934b5e5b4dea5
 
+DS225+ 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS225%2B_72806.pat
+Hash: bfddabe4ef9ee7f5c1264652ec5cc6da
+
+DS225+ 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS225%2B_72806.pat
+Hash: 04da03fb30adefa5e27bf5ed3fea4515
+
 DS225+ 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_DS225%2B_72806.pat
 Hash: 6175ccbaf431a9a45aad9ea31af9fc67
@@ -1870,14 +1878,6 @@ Hash: 4921aaf0c13238a4694fbf23b1c18405
 DS225+ 7.2.2 (7.2.2-72806-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-4/DSM_DS225%2B_72806.pat
 Hash: 983a63ff9dbffc8bb7af4e4be9150495
-
-DS225+ 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS225%2B_72806.pat
-Hash: bfddabe4ef9ee7f5c1264652ec5cc6da
-
-DS225+ 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS225%2B_72806.pat
-Hash: 04da03fb30adefa5e27bf5ed3fea4515
 
 DS225+ 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS225%2B_72806.pat
@@ -1903,6 +1903,14 @@ DS425+ 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_DS425%2B_81180.pat
 Hash: 836c1ac4f8ccfed2e8f1ce6e62f51996
 
+DS425+ 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS425%2B_72806.pat
+Hash: c98490fc516ae1e740c1dd659e9fdf61
+
+DS425+ 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS425%2B_72806.pat
+Hash: b99834df06341d1dc1cba68c098762c2
+
 DS425+ 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_DS425%2B_72806.pat
 Hash: 075ef8dfee58e462ede0538cf7593aa3
@@ -1926,14 +1934,6 @@ Hash: 56cc98e3016ecb861b3105e630241aab
 DS425+ 7.2.2 (7.2.2-72806-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-4/DSM_DS425%2B_72806.pat
 Hash: bd3be86bce505715652b286578c7d858
-
-DS425+ 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS425%2B_72806.pat
-Hash: c98490fc516ae1e740c1dd659e9fdf61
-
-DS425+ 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS425%2B_72806.pat
-Hash: b99834df06341d1dc1cba68c098762c2
 
 DS425+ 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS425%2B_72806.pat
@@ -2107,6 +2107,26 @@ FS6400 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_FS6400_72806.pat
 Hash: 1b726b745327977401045b7434de6ad4
 
+FS6400 7.2.1 (7.2.1-69057-14)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-14/DSM_FS6400_69057.pat
+Hash: ac68d94bd4538a38c5bbb550dc0b7d54
+
+FS6400 7.2.1 (7.2.1-69057-13)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-13/DSM_FS6400_69057.pat
+Hash: 40340ecd9a6b741624f40d25b5b108f4
+
+FS6400 7.2.1 (7.2.1-69057-12)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-12/DSM_FS6400_69057.pat
+Hash: 23df459e5ed9b7eba6ebfb3862ffb834
+
+FS6400 7.2.1 (7.2.1-69057-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-11/DSM_FS6400_69057.pat
+Hash: 37f6452725296e6f1b839a9b850850bc
+
+FS6400 7.2.1 (7.2.1-69057-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-10/DSM_FS6400_69057.pat
+Hash: 9bc9916e3b36c153b140c2e1d92c03c4
+
 FS6400 7.2.1 (7.2.1-69057-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-9/DSM_FS6400_69057.pat
 Hash: 5711cb72d782c1a2a265950f1681fffc
@@ -2130,26 +2150,6 @@ Hash: 9d59597ab6ccef1ffc6ca1faa96f671c
 FS6400 7.2.1 (7.2.1-69057-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-4/DSM_FS6400_69057.pat
 Hash: 7d1a96e03afbe9368d007a35d578fd0e
-
-FS6400 7.2.1 (7.2.1-69057-14)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-14/DSM_FS6400_69057.pat
-Hash: ac68d94bd4538a38c5bbb550dc0b7d54
-
-FS6400 7.2.1 (7.2.1-69057-13)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-13/DSM_FS6400_69057.pat
-Hash: 40340ecd9a6b741624f40d25b5b108f4
-
-FS6400 7.2.1 (7.2.1-69057-12)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-12/DSM_FS6400_69057.pat
-Hash: 23df459e5ed9b7eba6ebfb3862ffb834
-
-FS6400 7.2.1 (7.2.1-69057-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-11/DSM_FS6400_69057.pat
-Hash: 37f6452725296e6f1b839a9b850850bc
-
-FS6400 7.2.1 (7.2.1-69057-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-10/DSM_FS6400_69057.pat
-Hash: 9bc9916e3b36c153b140c2e1d92c03c4
 
 FS6400 7.2.1 (7.2.1-69057-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_FS6400_69057.pat
@@ -2187,6 +2187,14 @@ HD6500 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_HD6500_81180.pat
 Hash: 3f4ff545469f79a428c1c7bc94f7a1e0
 
+HD6500 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_HD6500_72806.pat
+Hash: 2bb173645852b06d0516b895ff4790d6
+
+HD6500 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_HD6500_72806.pat
+Hash: c9117d3ceb3c07a1b605a1af993dc239
+
 HD6500 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_HD6500_72806.pat
 Hash: bffc3a4524c7e03652a9cb9763fe9bb6
@@ -2215,33 +2223,9 @@ HD6500 7.2.2 (7.2.2-72806-3)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-3/DSM_HD6500_72806.pat
 Hash: a5165a1a35fb93abaf2c561c1ef38ce5
 
-HD6500 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_HD6500_72806.pat
-Hash: 2bb173645852b06d0516b895ff4790d6
-
-HD6500 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_HD6500_72806.pat
-Hash: c9117d3ceb3c07a1b605a1af993dc239
-
 HD6500 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_HD6500_72806.pat
 Hash: 590930cf1b5ea59e98d2caf9d8a50d18
-
-HD6500 7.2.1 (7.2.1-69057-9)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-9/DSM_HD6500_69057.pat
-Hash: d7db2c814fa31f664338f341faf10261
-
-HD6500 7.2.1 (7.2.1-69057-8)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-8/DSM_HD6500_69057.pat
-Hash: 825b37f958eb19b8a490bd3e1c91925a
-
-HD6500 7.2.1 (7.2.1-69057-7)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-7/DSM_HD6500_69057.pat
-Hash: 25f0d1466ef90afa9ec8fa56ee74c516
-
-HD6500 7.2.1 (7.2.1-69057-6)
-Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-6/DSM_HD6500_69057.pat
-Hash: b076215d13a7f51059384aef544fab3f
 
 HD6500 7.2.1 (7.2.1-69057-14)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-14/DSM_HD6500_69057.pat
@@ -2262,6 +2246,22 @@ Hash: e8460cc0597062646ad0ae4bf99c5524
 HD6500 7.2.1 (7.2.1-69057-10)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-10/DSM_HD6500_69057.pat
 Hash: 4e36a395a93aa9ab5e3e03b76d6d0b01
+
+HD6500 7.2.1 (7.2.1-69057-9)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-9/DSM_HD6500_69057.pat
+Hash: d7db2c814fa31f664338f341faf10261
+
+HD6500 7.2.1 (7.2.1-69057-8)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-8/DSM_HD6500_69057.pat
+Hash: 825b37f958eb19b8a490bd3e1c91925a
+
+HD6500 7.2.1 (7.2.1-69057-7)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-7/DSM_HD6500_69057.pat
+Hash: 25f0d1466ef90afa9ec8fa56ee74c516
+
+HD6500 7.2.1 (7.2.1-69057-6)
+Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057-6/DSM_HD6500_69057.pat
+Hash: b076215d13a7f51059384aef544fab3f
 
 HD6500 7.2.1 (7.2.1-69057-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_HD6500_69057.pat
@@ -2419,6 +2419,14 @@ DS725+ 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_DS725%2B_81180.pat
 Hash: 70bb119761e898154751bf7b0ae69339
 
+DS725+ 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS725%2B_72806.pat
+Hash: 45f60909f0d0f3c59f8af03d2f0d4941
+
+DS725+ 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS725%2B_72806.pat
+Hash: 2e05e34f6ca6c1938e212094e3db7de1
+
 DS725+ 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_DS725%2B_72806.pat
 Hash: c66ca66d8f31efcf78529f09a3ac1368
@@ -2442,14 +2450,6 @@ Hash: 136facb9f9f609a8db832734ff5c185d
 DS725+ 7.2.2 (7.2.2-72806-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-4/DSM_DS725%2B_72806.pat
 Hash: 3e49bdbaea102ff29e7f1cb82c0b6727
-
-DS725+ 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS725%2B_72806.pat
-Hash: 45f60909f0d0f3c59f8af03d2f0d4941
-
-DS725+ 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS725%2B_72806.pat
-Hash: 2e05e34f6ca6c1938e212094e3db7de1
 
 DS725+ 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS725%2B_72806.pat
@@ -2927,6 +2927,14 @@ DS1525+ 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_DS1525%2B_81180.pat
 Hash: e5db7fd1638d7136a72317dc1a71ba50
 
+DS1525+ 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS1525%2B_72806.pat
+Hash: a565f6331adf36347a591773c4d16b8e
+
+DS1525+ 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS1525%2B_72806.pat
+Hash: 62f5a30c86ee94c47f10d0696c9a812f
+
 DS1525+ 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_DS1525%2B_72806.pat
 Hash: 281b64750059bd39c50e8ed6464997aa
@@ -2950,14 +2958,6 @@ Hash: 421210ec4cdec348041acc5fe105ca21
 DS1525+ 7.2.2 (7.2.2-72806-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-4/DSM_DS1525%2B_72806.pat
 Hash: ace29e3406e6093cc07a8ef6f13e00bb
-
-DS1525+ 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS1525%2B_72806.pat
-Hash: a565f6331adf36347a591773c4d16b8e
-
-DS1525+ 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS1525%2B_72806.pat
-Hash: 62f5a30c86ee94c47f10d0696c9a812f
 
 DS1525+ 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS1525%2B_72806.pat
@@ -2995,6 +2995,14 @@ DS1825+ 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_DS1825%2B_81180.pat
 Hash: f693d9c352d95e06f3ca911d3c814511
 
+DS1825+ 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS1825%2B_72806.pat
+Hash: ef099a0551626b0f87d378196277eb8c
+
+DS1825+ 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS1825%2B_72806.pat
+Hash: a5598949f0c1b86a555ea76577f8d153
+
 DS1825+ 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_DS1825%2B_72806.pat
 Hash: fa4b21f48323fbfafb2e4666238a2de2
@@ -3018,14 +3026,6 @@ Hash: 6166bb99d72dd4ef306a6a9ce9625450
 DS1825+ 7.2.2 (7.2.2-72806-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-4/DSM_DS1825%2B_72806.pat
 Hash: ae455083309d6398985af768696be7e7
-
-DS1825+ 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS1825%2B_72806.pat
-Hash: ef099a0551626b0f87d378196277eb8c
-
-DS1825+ 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS1825%2B_72806.pat
-Hash: a5598949f0c1b86a555ea76577f8d153
 
 DS1825+ 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS1825%2B_72806.pat
@@ -3063,6 +3063,14 @@ DS925+ 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_DS925%2B_81180.pat
 Hash: 240f8f8754159b111e2aba1cc5c8a515
 
+DS925+ 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS925%2B_72806.pat
+Hash: 12b5b76658c39dbc6153486f7af4151a
+
+DS925+ 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS925%2B_72806.pat
+Hash: 647553e17209db1be64c1c4bd26386eb
+
 DS925+ 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_DS925%2B_72806.pat
 Hash: fccce18f50c3f1c936c19afa15e14a66
@@ -3086,14 +3094,6 @@ Hash: a4f263a45145d1780a3d8a1625a3e39b
 DS925+ 7.2.2 (7.2.2-72806-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-4/DSM_DS925%2B_72806.pat
 Hash: 44fa9fcf16727514d537637720ae2e13
-
-DS925+ 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS925%2B_72806.pat
-Hash: 12b5b76658c39dbc6153486f7af4151a
-
-DS925+ 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS925%2B_72806.pat
-Hash: 647553e17209db1be64c1c4bd26386eb
 
 DS925+ 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS925%2B_72806.pat
@@ -3183,6 +3183,14 @@ RS2825RP+ 7.3.0 (7.3.0-81180-0)
 Url: https://global.download.synology.com/download/DSM/release/7.3/81180/DSM_RS2825RP%2B_81180.pat
 Hash: bd83871236256bdd2833719df74b892c
 
+RS2825RP+ 7.2.2 (7.2.2-72806-11)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_RS2825RP%2B_72806.pat
+Hash: 3a98dd08735b39468622ef4106d7bf3c
+
+RS2825RP+ 7.2.2 (7.2.2-72806-10)
+Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_RS2825RP%2B_72806.pat
+Hash: 59c436ccb04df126e316f15c71f4038c
+
 RS2825RP+ 7.2.2 (7.2.2-72806-9)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-9/DSM_RS2825RP%2B_72806.pat
 Hash: d253b71076f78e9e3e16d3a59306bd5a
@@ -3206,14 +3214,6 @@ Hash: 38eb187885266869e2a9f1f342169081
 RS2825RP+ 7.2.2 (7.2.2-72806-4)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-4/DSM_RS2825RP%2B_72806.pat
 Hash: 0d88dd0912459568c737affec0bd77c5
-
-RS2825RP+ 7.2.2 (7.2.2-72806-11)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_RS2825RP%2B_72806.pat
-Hash: 3a98dd08735b39468622ef4106d7bf3c
-
-RS2825RP+ 7.2.2 (7.2.2-72806-10)
-Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_RS2825RP%2B_72806.pat
-Hash: 59c436ccb04df126e316f15c71f4038c
 
 RS2825RP+ 7.2.2 (7.2.2-72806-0)
 Url: https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_RS2825RP%2B_72806.pat
