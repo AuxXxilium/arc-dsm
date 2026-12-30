@@ -76,6 +76,11 @@ apollolake:
       hash: "67f05845194e8066380b40b6998615fc"
       zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
       ramdisk: "1deb17a7f2ebee2828b950f8afcb222b9531ca7998336473fd62776eabd09db5"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS218%2B_69057.pat"
+      hash: "44c2172bec128b330c3e0f0cf34b7552"
+      zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
+      ramdisk: "1deb17a7f2ebee2828b950f8afcb222b9531ca7998336473fd62776eabd09db5"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_DS218%2B_64570.pat"
       hash: "6abf123155a576220e1cddaf51fa35b3"
@@ -115,6 +120,11 @@ apollolake:
     "7.2.1-69057-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-1/DSM_DS418play_69057.pat"
       hash: "8fdfa2d630da44e5766a5c91da6360c1"
+      zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
+      ramdisk: "1c09094bc3e530ad7acf38592f8f959bfacdd39b2f562c3ce73d8c986865a302"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS418play_69057.pat"
+      hash: "c46a71b504d6da352341d983ab5a9b8e"
       zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
       ramdisk: "1c09094bc3e530ad7acf38592f8f959bfacdd39b2f562c3ce73d8c986865a302"
     "7.2.0-64570-1":
@@ -173,6 +183,16 @@ apollolake:
       hash: "aa5defa2332f6a8c45ed6120686e723f"
       zimage: "ba05eb7355511e451ff4271ca54b5c8a6d11695592c7d172b3f96839cf78415a"
       ramdisk: "48ca0380492b90f09abeeb76b9440b36a1099764eb9fde1e9db08f10b36522a7"
+    "7.2.1-69057-14":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-14/DSM_DS620slim_69057.pat"
+      hash: "d4ec0e56921d1b96ca93a5b183a4506a"
+      zimage: "f917308deb2e1c65d42c8e1e05552cb734a51eb11adceae132eed2e95f6ae83b"
+      ramdisk: "71bfa5c9e3fd7086c7f5b15a50a7d1106093fbe8f5f0e958ff411bf510e8ac58"
+    "7.2.1-69057-13":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-13/DSM_DS620slim_69057.pat"
+      hash: "8fbf35a42e42befbc5d96846b315286f"
+      zimage: "a78e6fae8906b234e543becb74909544352a97b87225fbb7b43831c55ec6a17a"
+      ramdisk: "afb756d15f6d3680b7fb9b23025bd58bb3b6cd2bb89de2922c91279472fe5866"
     "7.2.1-69057-12":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-12/DSM_DS620slim_69057.pat"
       hash: "b3db96d7daaad4ccc1c4a18d8068e316"
@@ -234,6 +254,11 @@ apollolake:
       hash: "a6901170e8b2a9956d2883216465a6f5"
       zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
       ramdisk: "16b1188b82dd8b789f5513a00a630fe6fefa82aa1138b6d6ddfe6119c55e4bd9"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS718%2B_69057.pat"
+      hash: "44f0577246294731c763181fc5a93fcc"
+      zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
+      ramdisk: "16b1188b82dd8b789f5513a00a630fe6fefa82aa1138b6d6ddfe6119c55e4bd9"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_DS718%2B_64570.pat"
       hash: "8bf08b9db2691fc0b2a673e456c99431"
@@ -273,6 +298,11 @@ apollolake:
     "7.2.1-69057-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-1/DSM_DS918%2B_69057.pat"
       hash: "f42d7da7fcaa24bc9409e857bdefff30"
+      zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
+      ramdisk: "a7c0fff95c689793f3b7920885e0b4eb17c5475d553528d35fb628e6c510ac9b"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS918%2B_69057.pat"
+      hash: "72ab2f5e35f23be4b4b0d70ec2e9a157"
       zimage: "2b3e1675e3143596d380f38cd66f867b46b052b80af4618676f012efed4efc0c"
       ramdisk: "a7c0fff95c689793f3b7920885e0b4eb17c5475d553528d35fb628e6c510ac9b"
     "7.2.0-64570-1":
@@ -317,6 +347,11 @@ broadwell:
       hash: "97c06b5d99a708b9c9eff62077b8a6bc"
       zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
       ramdisk: "949cc855cbc159552cd6fe3952a43fb3f8ae1aefd3172d7475e846a6a0ca519b"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS3617xs_69057.pat"
+      hash: "bda93b275177bba7bc1da6f5e75a992f"
+      zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
+      ramdisk: "949cc855cbc159552cd6fe3952a43fb3f8ae1aefd3172d7475e846a6a0ca519b"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_DS3617xs_64570.pat"
       hash: "4c6165e5c87d83d52a173679d320383f"
@@ -358,6 +393,11 @@ broadwell:
       hash: "31a3e2fdf2da08dceee4636c8fb87588"
       zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
       ramdisk: "1ce115de2c4213bd1dde960e988dea47869d608348d766dee10cf255ab1b2aa1"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS3617xsII_69057.pat"
+      hash: "4ff05823cdb980707b136dafa08ddf65"
+      zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
+      ramdisk: "1ce115de2c4213bd1dde960e988dea47869d608348d766dee10cf255ab1b2aa1"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_DS3617xsII_64570.pat"
       hash: "eccaf95f10ad80dd85880046c7b9753a"
@@ -397,6 +437,11 @@ broadwell:
     "7.2.1-69057-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-1/DSM_FS2017_69057.pat"
       hash: "776ad030354617d05f4d4ce8ff0481ae"
+      zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
+      ramdisk: "4b2e3f1ea9db097eb2d1a1918457428d75f0ed85230f126726b26a9138751c95"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_FS2017_69057.pat"
+      hash: "bb0e623d87125dfd3f777264cfe6992c"
       zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
       ramdisk: "4b2e3f1ea9db097eb2d1a1918457428d75f0ed85230f126726b26a9138751c95"
     "7.2.0-64570-1":
@@ -481,6 +526,11 @@ broadwell:
       hash: "0e7173198b5c4efee2d2d373e3766bdb"
       zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
       ramdisk: "3c33da32288d8921476e4f48511b9938483192c8767c9e6f5b9e71361f8b1200"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS18017xs%2B_69057.pat"
+      hash: "9e79160032c49f10966f6c457ac40c11"
+      zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
+      ramdisk: "3c33da32288d8921476e4f48511b9938483192c8767c9e6f5b9e71361f8b1200"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_RS18017xs%2B_64570.pat"
       hash: "958d1a8901c7e4f4890ff0db334836f0"
@@ -520,6 +570,11 @@ broadwell:
     "7.2.1-69057-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-1/DSM_RS3617RPxs_69057.pat"
       hash: "da66dd2a759ee30147a320f3206623cd"
+      zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
+      ramdisk: "81aa2e668b9cdcff4380f842d19c1f2388f9220c25785bba397376426834a263"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS3617RPxs_69057.pat"
+      hash: "3fc6715fb948264b7fdc7855c2fd9ab7"
       zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
       ramdisk: "81aa2e668b9cdcff4380f842d19c1f2388f9220c25785bba397376426834a263"
     "7.2.0-64570-1":
@@ -563,6 +618,11 @@ broadwell:
       hash: "67f33c491bd136346b5e83b7339c7076"
       zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
       ramdisk: "27068b23664ebabde911ef71a59d0fb6b9dda938c6c9afd560f5ba138c35155e"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS3617xs%2B_69057.pat"
+      hash: "2bf347d63a528a0a25055f8a816fb34c"
+      zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
+      ramdisk: "27068b23664ebabde911ef71a59d0fb6b9dda938c6c9afd560f5ba138c35155e"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_RS3617xs%2B_64570.pat"
       hash: "4f67e26410d154bae815ee60170caa5a"
@@ -599,6 +659,11 @@ broadwell:
       hash: "c06a077721de9d3b429860fdf1c7cd31"
       zimage: "1ec37f0250e8218f4efeacbb50f6e211c59c6be337b381277d4f1ca1c625a092"
       ramdisk: "f24fd66b1bcf8f132abfdfcbe60ce57dc7d40a9b3083eb7d25db10044c500347"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS3617xs_69057.pat"
+      hash: "e269839e35dc361d825a683e4059f9fa"
+      zimage: "4fb8a87867d14d6a1a1d02d655556baf9e10c25b610dedd839d4be8ea60e882d"
+      ramdisk: "3b612269e70e0a0f2b8a41064cf3a5041891026cc62fa82adfd9b28d90e4255c"
   "RS3618xs":
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_RS3618xs_90080.pat"
@@ -674,6 +739,11 @@ broadwell:
     "7.2.1-69057-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-1/DSM_RS4017xs%2B_69057.pat"
       hash: "ae6b1c6363420cc54dbbf0aef654b182"
+      zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
+      ramdisk: "21a5f745f1e98ef45cf884d28f9b5a952ef15feb8c2c8bcba4c0efa17584bea5"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS4017xs%2B_69057.pat"
+      hash: "beab20405c4a213610a8aa1063b92e17"
       zimage: "6fba28bc3743569d6d6ef761ea5d1d4d2f96128e9e13ee9312c43f50ff387bb5"
       ramdisk: "21a5f745f1e98ef45cf884d28f9b5a952ef15feb8c2c8bcba4c0efa17584bea5"
     "7.2.0-64570-1":
@@ -759,6 +829,11 @@ broadwellnk:
       hash: "92feef4c0c74655e7328a95c1a0310c5"
       zimage: "89100eceac2dd33d7290deb352d6ced734a261003777df7a5745075416dc81fe"
       ramdisk: "6773b66387ced44317b320e77b4c3810b0a4d3258707e646a9388b85dfe9c963"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS3018xs_69057.pat"
+      hash: "b5431a835ae922c35d3426adb6d7d1cc"
+      zimage: "89100eceac2dd33d7290deb352d6ced734a261003777df7a5745075416dc81fe"
+      ramdisk: "6773b66387ced44317b320e77b4c3810b0a4d3258707e646a9388b85dfe9c963"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_DS3018xs_64570.pat"
       hash: "a5cd14824e288e39830e704e58e52fb2"
@@ -839,6 +914,11 @@ broadwellnk:
     "7.2.1-69057-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-1/DSM_FS1018_69057.pat"
       hash: "4be3e3c2a271217ab2f6788cb3dc7fd6"
+      zimage: "89100eceac2dd33d7290deb352d6ced734a261003777df7a5745075416dc81fe"
+      ramdisk: "094e9edb89f930aefb4680df18340aec0836e3ddb91d129ca5550d5a12ab9faa"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_FS1018_69057.pat"
+      hash: "4b5a112ff74da453f8680c3a4632f7b4"
       zimage: "89100eceac2dd33d7290deb352d6ced734a261003777df7a5745075416dc81fe"
       ramdisk: "094e9edb89f930aefb4680df18340aec0836e3ddb91d129ca5550d5a12ab9faa"
     "7.2.0-64570-1":
@@ -1377,6 +1457,11 @@ denverton:
       hash: "2e3cfb30b7cbf6043eb3e9d5bacf0b18"
       zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
       ramdisk: "0affca3b8e0793080244d56d051a1a65398e26d2913dceab1d97bebee8a8f45a"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_DS1618%2B_69057.pat"
+      hash: "90a95d53a776028763383667624cd874"
+      zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
+      ramdisk: "0affca3b8e0793080244d56d051a1a65398e26d2913dceab1d97bebee8a8f45a"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_DS1618%2B_64570.pat"
       hash: "19f8ee90bb8e7bca2ac1549cc9fe179b"
@@ -1623,6 +1708,11 @@ denverton:
       hash: "40567cfb40f22da1aa2b08377edd2a15"
       zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
       ramdisk: "5b8d308434d3063a225a217690cbe96201062cd60086fee554efbd434922fdb9"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS2418%2B_69057.pat"
+      hash: "0a12489888e520bc22c79d072d8cbb56"
+      zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
+      ramdisk: "5b8d308434d3063a225a217690cbe96201062cd60086fee554efbd434922fdb9"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_RS2418%2B_64570.pat"
       hash: "f0fdf339b197a18e092baf73d0712bdd"
@@ -1664,6 +1754,11 @@ denverton:
       hash: "03228534673ac90d808023b466908e39"
       zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
       ramdisk: "1dca90a488344b240efd7fd60a3f65b250c4de0587b96c01479bc6435339eb62"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS2418RP%2B_69057.pat"
+      hash: "6625bed33b836f64df54395304b6df50"
+      zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
+      ramdisk: "1dca90a488344b240efd7fd60a3f65b250c4de0587b96c01479bc6435339eb62"
     "7.2.0-64570-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2/64570-1/DSM_RS2418RP%2B_64570.pat"
       hash: "be81f2c53a6a09905ff6cdbd20421c90"
@@ -1703,6 +1798,11 @@ denverton:
     "7.2.1-69057-1":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-1/DSM_RS2818RP%2B_69057.pat"
       hash: "8ec7d62c99ae0474aad04a0f58bca61c"
+      zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
+      ramdisk: "bca79506fca7337ccf2915bd7b615c32ad99fe1cb292f78346604113321a93e5"
+    "7.2.1-69057-0":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057/DSM_RS2818RP%2B_69057.pat"
+      hash: "4818d54af5f90808f71dca48e6970921"
       zimage: "b5de43863cbd62e68bed879ecc6a1ecd53a01e49660a0369603d9fce2d1eb50c"
       ramdisk: "bca79506fca7337ccf2915bd7b615c32ad99fe1cb292f78346604113321a93e5"
     "7.2.0-64570-1":
@@ -1804,6 +1904,16 @@ epyc7002:
       hash: "6f7e612ae18aeb7c2fce83ba804c0ce8"
       zimage: "6a849d132c7ad71b28adb272db14738620d13436831d6e352b1ddd4dd8eae918"
       ramdisk: "383564c635c30bdcaacf1c0c3bac428a96d69412966a7331c2d5eb0328948650"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_SA6400_86009.pat"
+      hash: "9283ed519b354bd19556e2954963b405"
+      zimage: "1db54de1ff8f51e0ac25b042dce3c32063ac1dd195655f533ddc0ed3eaf069e5"
+      ramdisk: "53c179683d068e7b16852e8b0fe3ad9cc097abdc8cfb9e580118a0a7f871c2a7"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_SA6400_86009.pat"
+      hash: "cc9237cff57f6f6c046f7b34f5fe2ba1"
+      zimage: "ac7e125231cf73ba0e8192085ca8122d009dddeafaeac4f8213f247f3d707371"
+      ramdisk: "f48d7357275fa0b54c56a2d7233234870653b5e1d52651814099e8395d9a304e"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_SA6400_86009.pat"
       hash: "b14bb75ef9c7e7de4a3dd69f5b30fd6e"
@@ -1856,6 +1966,11 @@ epyc7002:
       ramdisk: "48227142edd6ea969ebec6c3160c9939aef5a853e1ba2556d3401a68c5953357"
 epyc7003:
   "FS6420":
+    "7.4.1-90080-2":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-2/DSM_FS6420_90080.pat"
+      hash: "152556a7ebc8cb8c0dc43279af368571"
+      zimage: "3ca6fa12823e11daf210c2ced329be561ff0425da5e276206b5fe5389612a78d"
+      ramdisk: "75be66be199cdca4dcd2cded2e7a3c7e4e29ee0ed4a2076c51e19eca77394682"
     "7.4.1-90080-1":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_FS6420_90080.pat"
       hash: "d5813fea289af31ac396cecb498fc87f"
@@ -1871,6 +1986,16 @@ epyc7003:
       hash: "efc8839385a6abaae57e31653d768573"
       zimage: "794e7ec42e30d7b6b5d23e08fb7882de151878cfd2dbc35a16a32d7447041186"
       ramdisk: "69cabfa454f04d96375ba1351282afe698859a960078758dbe9ba20e7f4c0791"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_FS6420_86009.pat"
+      hash: "4eded92c38bd9a5aec0aed2c32def0be"
+      zimage: "4f8c3514c78d11aa05ae8860ab700b7efc93323907e68ad7d6d905c96110ab47"
+      ramdisk: "0ae874fc953abd1feef1820723ebb39742895368e7159e522b03c175d26f0a96"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_FS6420_86009.pat"
+      hash: "638d361135fed404dd444fcb2bf8ac9d"
+      zimage: "28872cf4026216666fef365af8673358e2f846318553bdec0d38f8bd77c02a57"
+      ramdisk: "48fbc8f8a0ef94b2f7875b906efe93e8eb688e791fec243f8702d66ba4065355"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_FS6420_86009.pat"
       hash: "eede0acb59a3afdb40eb9226c2b18249"
@@ -1882,6 +2007,11 @@ epyc7003:
       zimage: "8401e4500c1567412f004945e3849c69740cec71387cb9458e6db222ead6b9c0"
       ramdisk: "50daa6c0a55c64fc84a466aa92413f3894c3b689fbdb33a04a618be3fe9dd636"
   "RS11626xs+":
+    "7.4.1-90080-2":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-2/DSM_RS11626xs%2B_90080.pat"
+      hash: "594bd19cce8870040c24bb1cdd5d9377"
+      zimage: "3ca6fa12823e11daf210c2ced329be561ff0425da5e276206b5fe5389612a78d"
+      ramdisk: "5878a76e78f2722c55748042f9e26d78e7ead834b030b427443e12754a6e9c70"
     "7.4.1-90080-1":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_RS11626xs%2B_90080.pat"
       hash: "fca5e9aa454a7eea7bc0093f7f8d7519"
@@ -2273,6 +2403,16 @@ geminilakenk:
       hash: "983a63ff9dbffc8bb7af4e4be9150495"
       zimage: "67e770451c7251d47cb33040c50de29110756ae2fbb494fd44b77474f7989386"
       ramdisk: "d53b017725824c0a90bf079365a871bd009a6e3c8a1b005b0839f7325191edeb"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS225%2B_72806.pat"
+      hash: "bfddabe4ef9ee7f5c1264652ec5cc6da"
+      zimage: "45f2d6a69557508cb058cd11faf0fd4972f0622106d0a70a783fc7510a93775a"
+      ramdisk: "d2f083bcd87115f25c7c33db648ad449d912496bd8f21e0805109f19780bdbcd"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS225%2B_72806.pat"
+      hash: "04da03fb30adefa5e27bf5ed3fea4515"
+      zimage: "89bfea4766af54a8b7bfd5469c0e48f3f4e11bcc1c42f630dad7ac4115e20970"
+      ramdisk: "ee4a9613b7a057f09ce445d7b9c7fcab16aef7ac249bbe4a3a3f72a0da401f70"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS225%2B_72806.pat"
       hash: "9c3bae41a595d029a15c83acbf5eb0c8"
@@ -2334,6 +2474,16 @@ geminilakenk:
       hash: "bd3be86bce505715652b286578c7d858"
       zimage: "67e770451c7251d47cb33040c50de29110756ae2fbb494fd44b77474f7989386"
       ramdisk: "139dac329c350b8ee3597e3e2a0505e927b64105e7b21a66a801f371c0d13bd6"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS425%2B_72806.pat"
+      hash: "c98490fc516ae1e740c1dd659e9fdf61"
+      zimage: "45f2d6a69557508cb058cd11faf0fd4972f0622106d0a70a783fc7510a93775a"
+      ramdisk: "20f42c99c2c1d7fbd2284020174c5cae79a45384a0a895784c1e8d9ec2b98a83"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS425%2B_72806.pat"
+      hash: "b99834df06341d1dc1cba68c098762c2"
+      zimage: "89bfea4766af54a8b7bfd5469c0e48f3f4e11bcc1c42f630dad7ac4115e20970"
+      ramdisk: "f66a0175be08a925ab0159f85a74a5879fb1b3daf65db4a8a704f2eb5aeb8e9a"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS425%2B_72806.pat"
       hash: "0e70938eae1c6fb22222a973d6d2fb3b"
@@ -2350,6 +2500,16 @@ geminilakenk:
       hash: "e9e1917f388bb645dfdc8382ea2755ce"
       zimage: "6e0dd2d46a0dfd0a0e484019673aec88f2f070feef1fa07040e9d01dcad132d3"
       ramdisk: "42ff7254b7e5ffe2170019f3dacc197f0dbc0d563a24c8ee398147798665e29f"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_FS200T_86009.pat"
+      hash: "5ba866695910d6ec9cc6585e8ae29de0"
+      zimage: "1f0c4b352969b95874a9f0d78791eb9c1ac4dfcdde8a302a2e67091a77e54f05"
+      ramdisk: "a1a9a93e855a2e11cae8318731c8831df581504d435451a18b7a05bd4089d9ca"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_FS200T_86009.pat"
+      hash: "e3558cd27ea5789d5a373079b7bedee3"
+      zimage: "b7b430fb552a794e22a52bdc55bc7f794c5d4bfd792a65f26f260b67ba2f8b4a"
+      ramdisk: "a26dc026f0e2ed49023dbba740dfa7c5c854b706c51f0dfb76ea5e12ded6a3d9"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_FS200T_86009.pat"
       hash: "d3a1cdb6138040026084f78005619bad"
@@ -2372,6 +2532,16 @@ icelaked:
       hash: "5cf4d76d93a0d975b9b1a7e6be770137"
       zimage: "42e760f6fcce79c73cefba1dfa1a7629297c8a621d3551cdd8db8adcc219473c"
       ramdisk: "701fd20d8d3215ba1e4a9b60f37e8032b1945a70e3b0e393fbc7021daafb5646"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_FS3420_86009.pat"
+      hash: "cf870ac423f74893df69c4604e598df9"
+      zimage: "caec610dd3bd4b40a2f42269890cdac8ef8e7d8471fd7c5a104fc697c8e5f753"
+      ramdisk: "ab79fd4a592c4d595012274395a8b859425ae5b2e91a802f0c24921bee2d142e"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_FS3420_86009.pat"
+      hash: "8ee844095b31f216d67c55f3786ad834"
+      zimage: "9601bdb3483efc05c2a916e79d2f69a906fdad45e3667c67c0c904f14909ce1d"
+      ramdisk: "44a7e51ed203a48381b2b899585765cd82195d479217e7cb9e224d5fe94c46bc"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_FS3420_86009.pat"
       hash: "cc4ccec099db763820703843b442fb96"
@@ -2393,6 +2563,16 @@ icelaked:
       hash: "8fbacf5c0e794e97cee88995aca2759d"
       zimage: "42e760f6fcce79c73cefba1dfa1a7629297c8a621d3551cdd8db8adcc219473c"
       ramdisk: "1a33be7223f321b33e55b73a2f55ddceebe0539c4ce56c66b8f12a91924b4681"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_RS1626xs%2B_86009.pat"
+      hash: "8a3a41ffbce191f6fb2d45e434e2b0b6"
+      zimage: "caec610dd3bd4b40a2f42269890cdac8ef8e7d8471fd7c5a104fc697c8e5f753"
+      ramdisk: "e6b26e87820006a6c4f3be22f8904c87252188f1e6ac9bc6f5b2ea6bc51ab73a"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_RS1626xs%2B_86009.pat"
+      hash: "b267df70e371643dc8dc044c11b1540c"
+      zimage: "9601bdb3483efc05c2a916e79d2f69a906fdad45e3667c67c0c904f14909ce1d"
+      ramdisk: "461ced61d482e66e987a0d60337c38e9190ac918bace1bb71e4fe917c62e0af0"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_RS1626xs%2B_86009.pat"
       hash: "391b4eb0700d0323acedbe535ec15b32"
@@ -2414,6 +2594,16 @@ icelaked:
       hash: "a5c224f1f2832f7452138ecf080b466d"
       zimage: "42e760f6fcce79c73cefba1dfa1a7629297c8a621d3551cdd8db8adcc219473c"
       ramdisk: "4bcbe1cb46e1f533b47b4923eb1992eece3df7fe936a4f816b45af9b0900b2e4"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_RS3626xs_86009.pat"
+      hash: "4c8b853322522bffc0fbbd7a22c57717"
+      zimage: "caec610dd3bd4b40a2f42269890cdac8ef8e7d8471fd7c5a104fc697c8e5f753"
+      ramdisk: "994188e177a25a9a27224ec9c68994c7e74c5a2e50e4f3b4607bbfed3d408405"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_RS3626xs_86009.pat"
+      hash: "ba3a3656d4fca590d60d4f0606f635d3"
+      zimage: "9601bdb3483efc05c2a916e79d2f69a906fdad45e3667c67c0c904f14909ce1d"
+      ramdisk: "13547a9b6f209eb1337a92328a4116e86f6d9a3a4303d6ac4555f3cbfb96512f"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_RS3626xs_86009.pat"
       hash: "88d208d1cb6b10eb2142c90143e5b8b2"
@@ -2435,6 +2625,16 @@ icelaked:
       hash: "9bd933a4aa54db3cc1c9284aa60e9049"
       zimage: "42e760f6fcce79c73cefba1dfa1a7629297c8a621d3551cdd8db8adcc219473c"
       ramdisk: "f8438b8db634913555d049e1d948aadc855ba28e5ac5344f8b74d837117f1dac"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_RS4826xs%2B_86009.pat"
+      hash: "0902a539078243fa866b648921e74775"
+      zimage: "caec610dd3bd4b40a2f42269890cdac8ef8e7d8471fd7c5a104fc697c8e5f753"
+      ramdisk: "f6f2f838971035fdc9f4fb644b8d0ce3fcaa71bd15b867b011933ec080f980c2"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_RS4826xs%2B_86009.pat"
+      hash: "09d212b03981a5d84bea6e80922b9c19"
+      zimage: "9601bdb3483efc05c2a916e79d2f69a906fdad45e3667c67c0c904f14909ce1d"
+      ramdisk: "776411d4e6816f865c8bc60b88ccd1b3672905f28fcdceb5d39938964f01c7ef"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_RS4826xs%2B_86009.pat"
       hash: "c44503bf46ecd7583771ba040c674547"
@@ -2456,6 +2656,16 @@ icelaked:
       hash: "606b4c6b53f8934221de121a4d73d6fe"
       zimage: "42e760f6fcce79c73cefba1dfa1a7629297c8a621d3551cdd8db8adcc219473c"
       ramdisk: "10bbee80cb825e6abf50d7a21de8cd702a399bc25e0dd184d22a0c4ba8ba1975"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_RS6426xs%2B_86009.pat"
+      hash: "91a40ab8a84e7130a12eaff5c271420d"
+      zimage: "caec610dd3bd4b40a2f42269890cdac8ef8e7d8471fd7c5a104fc697c8e5f753"
+      ramdisk: "c863132919e7f57eeca32a47ab7586c4818cfa1d2ff83163658528f6bf4c758f"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_RS6426xs%2B_86009.pat"
+      hash: "93b14c714b07f8ecaff7fe0ae6568a7e"
+      zimage: "9601bdb3483efc05c2a916e79d2f69a906fdad45e3667c67c0c904f14909ce1d"
+      ramdisk: "3b1850c197940758400a273ce335307b38af4d73b784bb40358a7b915840eaa7"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_RS6426xs%2B_86009.pat"
       hash: "b61191c520d67fdf9dda3547e507178b"
@@ -2528,6 +2738,16 @@ purley:
       hash: "7d1a96e03afbe9368d007a35d578fd0e"
       zimage: "0044f45d42fcd4a68dc84ace656f53d78c816dbd98be4c9879812d5cdba2300e"
       ramdisk: "789627088f5c12b2c966cb05661eece23c2aa829b49b741b19f25a3e79de23c1"
+    "7.2.1-69057-14":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-14/DSM_FS6400_69057.pat"
+      hash: "ac68d94bd4538a38c5bbb550dc0b7d54"
+      zimage: "9a9350e6d9f86a447b5c84b8170e3864e1fb1e9febffa5ca73d3f8f25b62d864"
+      ramdisk: "229f8291215a4cdcdb20cb27684a8248d03bf8c6e17e8737b345da167b9b521d"
+    "7.2.1-69057-13":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-13/DSM_FS6400_69057.pat"
+      hash: "40340ecd9a6b741624f40d25b5b108f4"
+      zimage: "c62fc2fe38199886f8bb6471dec0bcddb0b07c3aa15bf43e6da59db987b3f6c3"
+      ramdisk: "8b2694114b681a3cffe2600d52d3577307d8b24e2cd07b910940d5218ad3d9f6"
     "7.2.1-69057-12":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-12/DSM_FS6400_69057.pat"
       hash: "23df459e5ed9b7eba6ebfb3862ffb834"
@@ -2554,6 +2774,11 @@ purley:
       zimage: "6cb5b2e563f4351b4e91130eff98c95bd8153ab5b67414e1926d1b917179195b"
       ramdisk: "be37f8816f54e11a4a9c4c8eadb2f41fba719d7564d0f7329e395fe6501ef64b"
   "HD6500":
+    "7.4.1-90080-2":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-2/DSM_HD6500_90080.pat"
+      hash: "c2a91165fdafd378a2f974360ad74d42"
+      zimage: "6767d35dbf8a047029b3b5e02a800a61bdf19193a70769934db53ed98f4c84fc"
+      ramdisk: "78b5960f5bdaa200ea5240345e05d6bca8ec25a7230a8f72f4a6c404b263428a"
     "7.4.1-90080-1":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_HD6500_90080.pat"
       hash: "a8ea91ae077314fceb43bbe49187d281"
@@ -2619,6 +2844,16 @@ purley:
       hash: "a5165a1a35fb93abaf2c561c1ef38ce5"
       zimage: "02e0d9d112e3e3bebe8f6f99fd10391ecb94663bfd8d55643adb528a6e204101"
       ramdisk: "ee32855ff2b8011ce2d22047f36c2651199eeec6941746f5643c2b53ae0d2866"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_HD6500_72806.pat"
+      hash: "2bb173645852b06d0516b895ff4790d6"
+      zimage: "0df92eaec82d33d2a4d2b1f4660ae7cbf254ab2591eb415d9849c60567f744d3"
+      ramdisk: "27e44b281b0a60dba8de76027a8d86177284f28c469df8664fc662d563af09b9"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_HD6500_72806.pat"
+      hash: "c9117d3ceb3c07a1b605a1af993dc239"
+      zimage: "b6a69389b9ec6922e05e9cfcceb1c61044407381ce1c43f409967821caedc4b6"
+      ramdisk: "1d942887676a42d5fbe465696dd2987a236d79d5201c18d0f9fdfead487c2385"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_HD6500_72806.pat"
       hash: "590930cf1b5ea59e98d2caf9d8a50d18"
@@ -2644,6 +2879,16 @@ purley:
       hash: "b076215d13a7f51059384aef544fab3f"
       zimage: "0690c1f15f2c4121220287008f458f6413ac516ce11a0602b2c79d3905e4f4ea"
       ramdisk: "2451e7c951c0f4d117510161ff3e8c4f1abe08acd68a122a83b3dc3e1c1fee75"
+    "7.2.1-69057-14":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-14/DSM_HD6500_69057.pat"
+      hash: "d8a73b106dffa96e19afc9fc49f8a434"
+      zimage: "9a9350e6d9f86a447b5c84b8170e3864e1fb1e9febffa5ca73d3f8f25b62d864"
+      ramdisk: "228341c6b9e2c849823d92843e38f0851e39bbb7ff38f9fdd0f322c51aba815d"
+    "7.2.1-69057-13":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-13/DSM_HD6500_69057.pat"
+      hash: "ac273aa5592ecb6b4e79068cde17a0e5"
+      zimage: "c62fc2fe38199886f8bb6471dec0bcddb0b07c3aa15bf43e6da59db987b3f6c3"
+      ramdisk: "5a25b6635063a4befd85637c3f019cd216c65e1b99a1ea5bd873a1de3dac70a2"
     "7.2.1-69057-12":
       url: "https://global.download.synology.com/download/DSM/release/7.2.1/69057-12/DSM_HD6500_69057.pat"
       hash: "d8b43a5bd231d5ba5ea4f146a86bd673"
@@ -2891,12 +3136,32 @@ r1000nk:
       hash: "3e49bdbaea102ff29e7f1cb82c0b6727"
       zimage: "7f3922bf2d6b4bf16677d9a7d11142c11eb8c3e1fd30ff1ffadf16d2f1179368"
       ramdisk: "32a35295c3dd7e77da500ff935e3943ec1ecc8283858c2d6b78f7b5091922a4a"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS725%2B_72806.pat"
+      hash: "45f60909f0d0f3c59f8af03d2f0d4941"
+      zimage: "a33ec7daf96c81faf269b77df602b65493cd6e753fca06cf8cc95012e734dd69"
+      ramdisk: "a13d24f1fd89b64b43ee67894efd9e60c40a3a2b3231c84cc450034ba354fa56"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS725%2B_72806.pat"
+      hash: "2e05e34f6ca6c1938e212094e3db7de1"
+      zimage: "76927cc85fb67f68897c149c52edada9ed5a21c1ab0b911fb2a415c80c497905"
+      ramdisk: "014539a37ffdd91bc7d58e7103cec1443efd50327fd35d0a58296b85a3dc25a7"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS725%2B_72806.pat"
       hash: "0b17cb3ccc5b6c7c1dcb9112be1095ed"
       zimage: "53d263eef2e0ce606aa0190292728d90ca699b0a61e91384a9ca87b3d5e7b41a"
       ramdisk: "34fa42252a0bf56b1f4ed6abef863337b58ea62759eae57c61f261628c2ef0a0"
   "DS725neo+":
+    "7.4.1-90080-2":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-2/DSM_DS725neo%2B_90080.pat"
+      hash: "aef07cbbb999a8c1682b1ceeda501d69"
+      zimage: "0483ea4a0363a20214aa4911cb2e0a066c276af4b12affa278792b848ae99462"
+      ramdisk: "b6feb9de95fa2396b12fc07b02b089031ad843201c8cd677ed8c755a5bad5e86"
+    "7.4.1-90080-1":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-1/DSM_DS725neo%2B_90080.pat"
+      hash: "e671708ee1d587eb7c18702d5c183c73"
+      zimage: "d260f3a08801dec7c471bb6d8635d77a567e97afdde3a19f0587b5faf062a318"
+      ramdisk: "6c2a5b6250f5ed830eff4ddeade16716eaeac8f3038d5b4f1e5cefbeb48afcc9"
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_DS725neo%2B_90080.pat"
       hash: "57b75ed9a3aaae2b2d18d452c69a444f"
@@ -3524,12 +3789,32 @@ v1000nk:
       hash: "ace29e3406e6093cc07a8ef6f13e00bb"
       zimage: "ba6c825c5be4f16398abb2b1ae960919e656e6ed12be5e4c73bcb5747bbbbdfa"
       ramdisk: "6a3dd91390f57496a159fd1793743e0adcc0ff480bc6f2a6d1f30b6d744a06b4"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS1525%2B_72806.pat"
+      hash: "a565f6331adf36347a591773c4d16b8e"
+      zimage: "44d509f4f37afede1bc94e4e535ee558ef8d95018479980fab5e25955028f032"
+      ramdisk: "6bda791aacaa79aed0f07cf88058c607c6071735fc07e660185e6527e5d39f58"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS1525%2B_72806.pat"
+      hash: "62f5a30c86ee94c47f10d0696c9a812f"
+      zimage: "cf20fc61668d7e39e541c49118d72714c32739a0ea27d4e86c82219476a8dc46"
+      ramdisk: "6ea7f16a8b04f4083ede1b6c8089272124f2d56ca2664335643f0fc15c326587"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS1525%2B_72806.pat"
       hash: "c000af5015b63683cd133f955952703c"
       zimage: "b487af2055835c833269ad6c864ba3207b4072a1577e2f5f9a63aa9aa9922f4e"
       ramdisk: "b6f2d6ff43c737b4db88a8f247e398c7183c3bb2e0220500d2bb99f3170265fb"
   "DS1525neo+":
+    "7.4.1-90080-2":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-2/DSM_DS1525neo%2B_90080.pat"
+      hash: "4ae62a9a6f8769b78324858b165c1eaf"
+      zimage: "e02ef3d831944a1d1a4a20c5fc72cf687151d306912c108e5b99a854cb7c67e6"
+      ramdisk: "668d9b52d860e024a10a752d3d8db12797e1dcb8406a9cfc7cb2cfb1ce02c393"
+    "7.4.1-90080-1":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-1/DSM_DS1525neo%2B_90080.pat"
+      hash: "dbaf3141ae2571052903ccd766ff1d60"
+      zimage: "9cc8f8f7e93490bdaf44d8cf893f651e7c4233d0b93ddd8ca0caab45bd2b7617"
+      ramdisk: "1d07416567444b78a6c697823dbaedcaec541ad164591c40e4a968c6a49e9cf6"
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_DS1525neo%2B_90080.pat"
       hash: "21bfea6784c16cddd1059d1d92797483"
@@ -3591,12 +3876,32 @@ v1000nk:
       hash: "ae455083309d6398985af768696be7e7"
       zimage: "ba6c825c5be4f16398abb2b1ae960919e656e6ed12be5e4c73bcb5747bbbbdfa"
       ramdisk: "dfe7d86083a816215d9a07e34b1f57fe16149a8ad1e8f5ce1143ce5d467f13c2"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS1825%2B_72806.pat"
+      hash: "ef099a0551626b0f87d378196277eb8c"
+      zimage: "44d509f4f37afede1bc94e4e535ee558ef8d95018479980fab5e25955028f032"
+      ramdisk: "591de7e1b5e0fadc9b0414538cf80f875cb85bfadccd6f7f6bec6f6178bbe10d"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS1825%2B_72806.pat"
+      hash: "a5598949f0c1b86a555ea76577f8d153"
+      zimage: "cf20fc61668d7e39e541c49118d72714c32739a0ea27d4e86c82219476a8dc46"
+      ramdisk: "3335341078deb4ddbda5cea330cc8d22ba648361f7f0a8c560fe7b8ee5d066ef"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS1825%2B_72806.pat"
       hash: "2f68faa10229ebff1a801521fcc48ac9"
       zimage: "b487af2055835c833269ad6c864ba3207b4072a1577e2f5f9a63aa9aa9922f4e"
       ramdisk: "c9a3e1b87567edf6843160397732bc7708f830292b711a2f0c46c5930cad349f"
   "DS1825neo+":
+    "7.4.1-90080-2":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-2/DSM_DS1825neo%2B_90080.pat"
+      hash: "d3de0619961135d43fb5333758e92b89"
+      zimage: "e02ef3d831944a1d1a4a20c5fc72cf687151d306912c108e5b99a854cb7c67e6"
+      ramdisk: "dd062a19cff7677081a5f423800070e6b10d1f25e58c0ba733b80c500cf3b571"
+    "7.4.1-90080-1":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-1/DSM_DS1825neo%2B_90080.pat"
+      hash: "d0daa396b29c9eb5ea06b80a1a6e1749"
+      zimage: "9cc8f8f7e93490bdaf44d8cf893f651e7c4233d0b93ddd8ca0caab45bd2b7617"
+      ramdisk: "3a4bbe8e69a385d85f6057230872796a4397080fbd5aa6dfcc7b01d4138cb8d2"
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_DS1825neo%2B_90080.pat"
       hash: "295f9df0f176d9d2f25bb4a3ebe0dd55"
@@ -3658,12 +3963,32 @@ v1000nk:
       hash: "44fa9fcf16727514d537637720ae2e13"
       zimage: "ba6c825c5be4f16398abb2b1ae960919e656e6ed12be5e4c73bcb5747bbbbdfa"
       ramdisk: "ced894987ae52aac311af437a812ddbdf5e5fd1b02a41506619d603067fdf40d"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_DS925%2B_72806.pat"
+      hash: "12b5b76658c39dbc6153486f7af4151a"
+      zimage: "44d509f4f37afede1bc94e4e535ee558ef8d95018479980fab5e25955028f032"
+      ramdisk: "703917453e19095faa11cd5ced389a1ef746ef9cbb786e758e06a520a38fa547"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_DS925%2B_72806.pat"
+      hash: "647553e17209db1be64c1c4bd26386eb"
+      zimage: "cf20fc61668d7e39e541c49118d72714c32739a0ea27d4e86c82219476a8dc46"
+      ramdisk: "35f2f17912d850e38632f9a93702045602cbaa5fa269acd63f8bbfe25fb78e26"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_DS925%2B_72806.pat"
       hash: "fe642d1e762e8a050aa5d307e0f4c0d1"
       zimage: "b487af2055835c833269ad6c864ba3207b4072a1577e2f5f9a63aa9aa9922f4e"
       ramdisk: "0ea33257ec0ac56ff74e01a688fc31987c6046e21830bc72165d6ab136c6e7c0"
   "DS925neo+":
+    "7.4.1-90080-2":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-2/DSM_DS925neo%2B_90080.pat"
+      hash: "75080ccf6e2400be6db7b98be23a1281"
+      zimage: "e02ef3d831944a1d1a4a20c5fc72cf687151d306912c108e5b99a854cb7c67e6"
+      ramdisk: "9432699be9bf005458468fa09968747e6baccab0a21e323bd456e78549fceb8e"
+    "7.4.1-90080-1":
+      url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080-1/DSM_DS925neo%2B_90080.pat"
+      hash: "443c3d9c4367af5ab53a65f0d5936993"
+      zimage: "9cc8f8f7e93490bdaf44d8cf893f651e7c4233d0b93ddd8ca0caab45bd2b7617"
+      ramdisk: "a6ee48df8bdfc9881208b809caa268b0e82c12bbe887ca4113ff22335474747f"
     "7.4.1-90080-0":
       url: "https://global.download.synology.com/download/DSM/release/7.4.1/90080/DSM_DS925neo%2B_90080.pat"
       hash: "a756af69cfff0e17b242ddae1a86a27e"
@@ -3708,6 +4033,16 @@ v1000nk:
       hash: "8f9ad8be66cfaa110394cba7aaf1fec1"
       zimage: "2a0e3487067fe9473677be5945a8273e0c5ead51ea41fb863e6c5854950a87c8"
       ramdisk: "04e64e0ce9622f566655562eaa2f0769f133731068b23dba5a2231465f5394dd"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_RS2423RP%2BII_86009.pat"
+      hash: "b53a3502b23d1ca2cb2f54375edfff5b"
+      zimage: "3feae4d32087fec5749d252c2d481b4fb95f5707c1fc12c660a94cbb470cb52e"
+      ramdisk: "3b38433179efdaa66afa0299d037d9590e114c3a7d583adc754976a34df98623"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_RS2423RP%2BII_86009.pat"
+      hash: "b71a3d5d3a74f13a8bd6c11e6c784016"
+      zimage: "5a5659906ddd51f5d9148f5dd65c6b3ba1318d5865d75f41b814d9b00f39c541"
+      ramdisk: "78ece4b0955088806d97cfad7198e84f68213016599475e0b976fbaafb85d13d"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_RS2423RP%2BII_86009.pat"
       hash: "987edc39d8347c1e483530a08d8f3693"
@@ -3784,6 +4119,16 @@ v1000nk:
       hash: "0d88dd0912459568c737affec0bd77c5"
       zimage: "ba6c825c5be4f16398abb2b1ae960919e656e6ed12be5e4c73bcb5747bbbbdfa"
       ramdisk: "149552e5433abb3674c149f0292d27aebf7fabb504c2b463df8abb48fa9d5ec3"
+    "7.2.2-72806-11":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-11/DSM_RS2825RP%2B_72806.pat"
+      hash: "3a98dd08735b39468622ef4106d7bf3c"
+      zimage: "44d509f4f37afede1bc94e4e535ee558ef8d95018479980fab5e25955028f032"
+      ramdisk: "e55685107e75f8613b82253605bd4fbff4959ff3bea91662323417f1bac6cc9b"
+    "7.2.2-72806-10":
+      url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806-10/DSM_RS2825RP%2B_72806.pat"
+      hash: "59c436ccb04df126e316f15c71f4038c"
+      zimage: "cf20fc61668d7e39e541c49118d72714c32739a0ea27d4e86c82219476a8dc46"
+      ramdisk: "0bc7066d9d6c4ba4e5edd8760065328ac277a6d3b5a6509706da58f01ac7d868"
     "7.2.2-72806-0":
       url: "https://global.download.synology.com/download/DSM/release/7.2.2/72806/DSM_RS2825RP%2B_72806.pat"
       hash: "2a334064e4421c7031d5502c63b05837"
@@ -3800,6 +4145,16 @@ v1000nk:
       hash: "63df25bd446f2494027cd06e18edfee6"
       zimage: "2a0e3487067fe9473677be5945a8273e0c5ead51ea41fb863e6c5854950a87c8"
       ramdisk: "92a03d66094b16a07049e05dbf3e80ac1ad8c6a01b51f21c16828c037f665275"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_RS826%2B_86009.pat"
+      hash: "20351bedd836fd52f46d46cbe0d9c714"
+      zimage: "3feae4d32087fec5749d252c2d481b4fb95f5707c1fc12c660a94cbb470cb52e"
+      ramdisk: "d8f6ecd8bb203997f4bff3ff99ed6db58a36ae916fa7e3b9055b9754b8f8de50"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_RS826%2B_86009.pat"
+      hash: "4710802e3dde1f5414b9d82793ece8ab"
+      zimage: "5a5659906ddd51f5d9148f5dd65c6b3ba1318d5865d75f41b814d9b00f39c541"
+      ramdisk: "7bb74d6e6e02e3686032263099393e892ee83a3b85ac8e3b3b9daa927e132431"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_RS826%2B_86009.pat"
       hash: "8fd430d4e4e2cd6fe3852413dd68d9dc"
@@ -3821,6 +4176,16 @@ v1000nk:
       hash: "84be0ae4bb4cf3cd1558c1363b39ed4c"
       zimage: "2a0e3487067fe9473677be5945a8273e0c5ead51ea41fb863e6c5854950a87c8"
       ramdisk: "bd586a7b79b2f175d44df98a86225583aae5a72708f38b03cadee3f8092fcb93"
+    "7.3.2-86009-6":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-6/DSM_RS826RP%2B_86009.pat"
+      hash: "8ef71dd6c10099ddca1aa787983b59dc"
+      zimage: "3feae4d32087fec5749d252c2d481b4fb95f5707c1fc12c660a94cbb470cb52e"
+      ramdisk: "f697a7756395b4700457fe7bed94d727fb0acde8d441f57e7b9c20f1a4a8c5f5"
+    "7.3.2-86009-5":
+      url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-5/DSM_RS826RP%2B_86009.pat"
+      hash: "979bda348fc6d6256beb26f6c96290de"
+      zimage: "5a5659906ddd51f5d9148f5dd65c6b3ba1318d5865d75f41b814d9b00f39c541"
+      ramdisk: "81d3554e0573633ba17a494d096359e6d63a2a1e2f8ddb432b8f593f8c2e6870"
     "7.3.2-86009-4":
       url: "https://global.download.synology.com/download/DSM/release/7.3.2/86009-4/DSM_RS826RP%2B_86009.pat"
       hash: "923e46f0cd3860c5f5b324e2ff68695b"
